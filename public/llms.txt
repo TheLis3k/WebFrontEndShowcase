@@ -157,12 +157,12 @@ Each was designed, built, and shipped (or open-sourced) by one person unless not
   Tech: React, Svelte, Drizzle, Tailwind CSS, Claude, Vercel.
   -> https://creativeshape.pl
 
-- **Evenciki.pl** -- Event-planning platform built with university friends in one month:
-  create an event, share a link, collect attendee responses. Mobile-first, bilingual (PL/EN).
+- **Evenciki** (no longer online) -- Event-planning platform built with university friends in
+  one month: users could create an event, share a link and collect attendee responses. It was
+  mobile-first and bilingual (PL/EN).
   Ksawery handled team motivation, brand planning, scope definition, and out-of-scope
   trade-offs to ship the MVP as fast as possible.
   Tech: SvelteKit 5, NestJS, Drizzle ORM, PostgreSQL, TanStack Query, Tailwind, Bun.
-  -> https://evenciki.pl
 
 - **WizytowkaWeb (this portfolio)** -- The comet that flies through the DOM is a hand-built
   canvas animation system following a 1,500-point Catmull-Rom flight path -- built because a
@@ -175,26 +175,26 @@ Each was designed, built, and shipped (or open-sourced) by one person unless not
   The kind of auth most teams cut corners on -- done properly here. Built because the local
   pizzeria's only web presence was an old photo on Facebook.
   Tech: React, TypeScript, Spring Boot, PostgreSQL, TanStack Query, Zustand, Docker.
-  -> https://github.com/TheLis3k/WizytowkaSandbox
+  -> https://github.com/TheLis3k/RestaurantAdmin
 
 - **RyboKalkulator** -- Mobile app built for a friend working at a fish counter: add fish
   species with photos and trilingual names (3 languages), then price them fast. Designed for
   a low-end device (~1 GB RAM, old CPU), so lightweight and snappy was the whole brief --
   and it held up through a full busy season.
-  Tech: Flutter, Dart, NoSQL DB, C++.
+  Tech: Flutter, Dart, Hive (NoSQL).
   -> https://github.com/TheLis3k/RyboKalkulator
 
-- **How Much Is My Hot Wheels** -- Spring Boot REST API that scrapes eBay, Etsy, OLX, Vinted,
-  and the Hot Wheels Wiki in parallel to aggregate live die-cast valuations. Built because it
-  should exist. Public platform APIs were gatekept, so JSoup and Playwright scrapers were
-  written instead.
+- **How Much Is My Hot Wheels** -- Spring Boot REST API that values die-cast cars from
+  eBay, OLX and Vinted listings, scraped one after another. The car catalogue comes from the
+  Hot Wheels Fandom Wiki. Built because it should exist. Public platform APIs were gatekept,
+  so JSoup and Playwright scrapers were written instead.
   Tech: Java 21, Spring Boot, MongoDB, JSoup, Playwright, Docker.
   -> https://github.com/TheLis3k/how-much-is-my-hot-wheels
 
-- **003-Expense-Tracker** -- First React project: interactive expense tracker with ChartJS
-  visualisations, live currency conversion via API, and full RWD.
-  Tech: React, JavaScript, CSS, ChartJS.
-  -> https://github.com/TheLis3k/003-Expense-Tracker
+- **Money Planner** -- Envelope-budgeting app: split your income into categories up front,
+  then track what is planned, spent and left. Can sync an encrypted copy of the data to GitHub.
+  Tech: Flutter, Dart, SQLite.
+  -> https://github.com/TheLis3k/MoneyPlaner
 
 - **FiveM Server DB Administration** -- Early project (age ~13-14): co-built a GTA 5 emulator
   server with friends, owned the MySQL database, handled bug reports, designed queries, and
